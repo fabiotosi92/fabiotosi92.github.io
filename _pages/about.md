@@ -267,7 +267,7 @@ redirect_from:
         <span class="member-role">Post-doc</span>
       </div>
       <div class="member">
-        <img src="/images/francesco-taccetti.jpg" width="640" height="640" alt="Francesco Taccetti">
+        <img src="/images/francesco-taccetti.jpg" width="320" height="320" alt="Francesco Taccetti">
         <span class="member-name">Francesco Taccetti</span>
         <span class="member-role">Research Fellow</span>
       </div>
@@ -302,7 +302,7 @@ redirect_from:
         <span class="member-role">Visiting PhD Student · China University of Geosciences (Wuhan)</span>
       </div>
       <div class="member">
-        <a href="https://hongboli-harper.github.io/"><img src="/images/hongbo-li.jpg" width="640" height="640" alt="Hongbo Li"></a>
+        <a href="https://hongboli-harper.github.io/"><img src="/images/hongbo-li.jpg" width="320" height="320" alt="Hongbo Li"></a>
         <span class="member-name">Hongbo Li</span>
         <span class="member-role">Visiting PhD Student · Beihang University</span>
       </div>
