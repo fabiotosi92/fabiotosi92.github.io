@@ -267,6 +267,11 @@ redirect_from:
         <span class="member-role">Post-doc</span>
       </div>
       <div class="member">
+        <img src="/images/francesco-taccetti.jpg" width="640" height="640" alt="Francesco Taccetti">
+        <span class="member-name">Francesco Taccetti</span>
+        <span class="member-role">Research Fellow</span>
+      </div>
+      <div class="member">
         <a href="https://zorangong.github.io/"><img src="/images/zgong.jpg" alt="Ziren Gong"></a>
         <span class="member-name">Ziren Gong</span>
         <span class="member-role">PhD Student</span>
@@ -284,17 +289,22 @@ redirect_from:
       <div class="member">
         <a href="https://mehdiamlal.com/"><img src="/images/mamlal.jpg" width="320" height="320" alt="Mehdi Amlal"></a>
         <span class="member-name">Mehdi Amlal</span>
-        <span class="member-role">PhD Student · from Nov 2026</span>
+        <span class="member-role">PhD Student</span>
       </div>
       <div class="member">
         <a href="https://it.linkedin.com/in/gabriele-pattarozzi"><img src="/images/gpattarozzi.jpg" width="320" height="320" alt="Gabriele Pattarozzi"></a>
         <span class="member-name">Gabriele Pattarozzi</span>
-        <span class="member-role">PhD Student · from Nov 2026</span>
+        <span class="member-role">PhD Student</span>
       </div>
       <div class="member">
         <a href="https://mikemiller0401.github.io/"><img src="/images/ctian.jpg" width="320" height="320" alt="Chenyu Tian"></a>
         <span class="member-name">Chenyu Tian</span>
         <span class="member-role">Visiting PhD Student · China University of Geosciences (Wuhan)</span>
+      </div>
+      <div class="member">
+        <a href="https://hongboli-harper.github.io/"><img src="/images/hongbo-li.jpg" width="640" height="640" alt="Hongbo Li"></a>
+        <span class="member-name">Hongbo Li</span>
+        <span class="member-role">Visiting PhD Student · Beihang University</span>
       </div>
     </div>
 
