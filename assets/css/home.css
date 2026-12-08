@@ -111,18 +111,8 @@ body.home a:hover { color: var(--accent-2); border-bottom-color: var(--accent); 
   height: var(--nav-h);
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 1.5rem;
+  gap: 1.6rem;
 }
-.brand {
-  font-family: var(--serif);
-  font-size: 1.12rem;
-  letter-spacing: -.01em;
-  color: var(--ink);
-  border: 0 !important;
-  white-space: nowrap;
-}
-.brand:hover { color: var(--accent); }
 .navlinks {
   display: flex;
   align-items: center;
