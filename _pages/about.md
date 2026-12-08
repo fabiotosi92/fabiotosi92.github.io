@@ -14,7 +14,6 @@ redirect_from:
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow">Junior Assistant Professor ·&nbsp;<a class="lab-link" href="https://cvlab-unibo.github.io/">CVLab</a>, University of Bologna</p>
       <h1>Fabio Tosi</h1>
       <p class="hero-lead">
         I am a <strong>Junior Assistant Professor (RTDA)</strong> in the <a class="lab-link" href="https://cvlab-unibo.github.io/"><strong>Computer Vision Laboratory (CVLab)</strong></a> at the Department of Computer Science and Engineering (DISI), <a href="https://www.unibo.it/it">University of Bologna</a>. I work at the intersection of <strong>computer vision</strong> and <strong>deep learning</strong>, on machines that understand the 3D structure of the world: stereo matching, monocular depth estimation, neural rendering, SLAM and 3D reconstruction. I am just as interested in shrinking these models until they run on embedded and low-power devices, down to a phone. The same interest runs through my teaching, on <strong>GPU-accelerated computing</strong>.
@@ -76,7 +75,7 @@ redirect_from:
       <div class="row">
         <div class="row-label">Service</div>
         <div class="row-body">
-          <p>Since 2024, I serve as <strong>Associate Editor</strong> for <a href="https://www.sciencedirect.com/journal/pattern-recognition/about/editorial-board">Pattern Recognition (Elsevier)</a>. I have also served as Area Chair at CVPR 2026, ECCV 2026, ACCV 2026, and ICIAP 2025, and as Associate Editor at IROS 2025.</p>
+          <p>Since 2024, I serve as <strong>Associate Editor</strong> for <a href="https://www.sciencedirect.com/journal/pattern-recognition/about/editorial-board">Pattern Recognition (Elsevier)</a>. I regularly serve as <strong>Area Chair</strong> at the main computer vision conferences, most recently <strong>CVPR 2027</strong>, and as Associate Editor for robotics conferences.</p>
         </div>
       </div>
 
