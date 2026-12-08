@@ -75,7 +75,7 @@ redirect_from:
       <div class="row">
         <div class="row-label">Service</div>
         <div class="row-body">
-          <p>Since 2024, I serve as <strong>Associate Editor</strong> for <a href="https://www.sciencedirect.com/journal/pattern-recognition/about/editorial-board">Pattern Recognition (Elsevier)</a>. I regularly serve as <strong>Area Chair</strong> at the main computer vision conferences, most recently <strong>CVPR 2027</strong>, and as Associate Editor for robotics conferences.</p>
+          <p>Since 2024, I serve as <strong>Associate Editor</strong> for <a href="https://www.sciencedirect.com/journal/pattern-recognition/about/editorial-board">Pattern Recognition (Elsevier)</a>. I serve as <strong>Area Chair</strong> at <strong>CVPR</strong>, <strong>ECCV</strong>, <strong>ACCV</strong> and <strong>ICIAP</strong>, and as Associate Editor at <strong>IROS</strong>.</p>
         </div>
       </div>
 
