@@ -105,6 +105,10 @@ redirect_from:
     </div>
 
     <ul class="news">
+      <li data-kind="paper">
+        <span class="news-date">12/2026</span>
+        <span>1 paper accepted to <strong>ICLR 2027</strong>!</span>
+      </li>
       <li data-kind="award">
         <span class="news-date">10/2026</span>
         <span>Our project <strong>PREMISE</strong> has been funded by <strong>PRIN 2026</strong>, ranked 2nd in panel PE6 on the under-40 line. I am part of the Bologna unit, with <a href="https://mattpoggi.github.io/">Matteo Poggi</a> as <strong>Co-PI</strong>, in a consortium with UNIMORE, Trento, CNR and Politecnico di Milano.</span>
@@ -129,15 +133,15 @@ redirect_from:
         <span class="news-date">09/2026</span>
         <span>The <a href="https://sites.google.com/view/neuslam"><strong>3rd Workshop on Neural SLAM (NeuSLAM)</strong></a> I co-organized took place at ECCV 2026 in Malmö, Sweden. Thanks to all the speakers and everyone who joined!</span>
       </li>
-      <li data-kind="paper">
-        <span class="news-date">08/2026</span>
-        <span>1 paper accepted to BMVC 2026!</span>
-      </li>
     </ul>
 
     <details class="more">
       <summary><span class="closed">Earlier news</span><span class="open">Hide earlier news</span></summary>
       <ul class="news">
+        <li data-kind="paper">
+          <span class="news-date">08/2026</span>
+          <span>1 paper accepted to BMVC 2026!</span>
+        </li>
         <li data-kind="paper">
           <span class="news-date">06/2026</span>
           <span>3 papers accepted to ECCV 2026, 1 paper accepted to IROS 2026!</span>
