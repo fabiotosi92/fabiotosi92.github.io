@@ -20,7 +20,7 @@ redirect_from:
       </p>
       <div class="actions">
         <a class="btn btn-solid" href="/files/Fabio_Tosi_s_CV.pdf">Curriculum Vitae</a>
-        <span class="actions-note">updated 12/10/2026</span>
+        <span class="actions-note">updated 24/12/2026</span>
       </div>
 
       <!-- Brand marks: Font Awesome Free 6.7.2, icons under CC BY 4.0 -->
@@ -105,6 +105,10 @@ redirect_from:
     </div>
 
     <ul class="news">
+      <li data-kind="role">
+        <span class="news-date">12/2026</span>
+        <span>Honored to serve as <strong>Area Chair</strong> at ICCV 2027!</span>
+      </li>
       <li data-kind="paper">
         <span class="news-date">12/2026</span>
         <span>1 paper accepted to <strong>ICLR 2027</strong>!</span>
@@ -129,15 +133,15 @@ redirect_from:
         <span class="news-date">09/2026</span>
         <span>Our paper <a href="https://huggingface.co/spaces/huawei-bayerlab/marigold-v2-web">“Marigold V2: Revisiting Diffusion Transformers for Monocular Depth Estimation”</a> has been accepted at <strong>SIGGRAPH Asia 2026</strong> (ACM Transactions on Graphics)!</span>
       </li>
-      <li data-kind="event">
-        <span class="news-date">09/2026</span>
-        <span>The <a href="https://sites.google.com/view/neuslam"><strong>3rd Workshop on Neural SLAM (NeuSLAM)</strong></a> I co-organized took place at ECCV 2026 in Malmö, Sweden. Thanks to all the speakers and everyone who joined!</span>
-      </li>
     </ul>
 
     <details class="more">
       <summary><span class="closed">Earlier news</span><span class="open">Hide earlier news</span></summary>
       <ul class="news">
+        <li data-kind="event">
+          <span class="news-date">09/2026</span>
+          <span>The <a href="https://sites.google.com/view/neuslam"><strong>3rd Workshop on Neural SLAM (NeuSLAM)</strong></a> I co-organized took place at ECCV 2026 in Malmö, Sweden. Thanks to all the speakers and everyone who joined!</span>
+        </li>
         <li data-kind="paper">
           <span class="news-date">08/2026</span>
           <span>1 paper accepted to BMVC 2026!</span>
